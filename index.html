@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEBINAR PRO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background:#f1f1f1;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        .form-header{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .form-header small{
+            color:#2c5aff;
+            font-weight:700;
+            letter-spacing:1px;
+        }
+
+        .form-header h1{
+            font-weight:700;
+        }
+
+        .form-header p{
+            color:#6c757d;
+        }
+
+        .form-card{
+            background:#e9e9e9;
+            padding:40px;
+            border-radius:20px;
+            max-width:700px;
+            margin:auto;
+        }
+
+        .form-control,
+        .form-select{
+            border-radius:12px;
+            padding:14px;
+            background:#f3f3f3;
+            border:1px solid #d0d0d0;
+        }
+
+        .btn-daftar{
+            background: #2c5aff;
+            color:white;
+            border:none;
+            padding:15px;
+            border-radius:12px;
+            font-weight:600;
+            width:100%;
+            margin-top:15px;
+            transition:0.3s;
+        }
+
+        .btn-daftar:hover{
+            transform:translateY(-2px);
+            opacity:0.9;
+        }
+
+        .note{
+            text-align:center;
+            font-size:14px;
+            color:#6c757d;
+            margin-top:15px;
+        }
+        .custom-navbar {
+            background-color: #f8f9fa;
+        }
+
+        .section-bg{
+            background:#f3f3f3;
+            padding:60px 0;
+        }
+
+        .webinar-img{
+            width:100%;
+            border-radius:15px;
+        }
+
+        .badge-box{
+            background:white;
+            border-radius:20px;
+            padding:40px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .cta-section{
+            background: linear-gradient(135deg,#3f4c6b,#5a5f84);
+            color:white;
+            padding:100px 0;
+            text-align:center;
+        }
+
+        .cta-title{
+            font-size:48px;
+            font-weight:700;
+        }
+
+        .cta-subtitle{
+            font-size:20px;
+            opacity:0.9;
+            margin-top:15px;
+        }
+
+        .cta-btn{
+            background:#e5e5e5;
+            color:#1f2a44;
+            padding:15px 35px;
+            border-radius:12px;
+            font-weight:600;
+            margin-top:30px;
+            display:inline-block;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        .cta-btn:hover{
+            background:white;
+            transform:translateY(-3px);
+        }
+
+        .feature-list{
+            margin-top:50px;
+        }
+
+        .feature-item{
+        font-size:18px;
+        }
+
+        .kelas-section{
+            background:#e9e9e9;
+            padding:50px 0;
+        }
+
+        .card-kelas{
+            width:220px;
+            border-radius:12px;
+            overflow:hidden;
+            background:#dcdcdc;
+            text-align:center;
+        }
+
+        .card-kelas img{
+            width:100%;
+            height:280px;
+            object-fit:cover;
+        }
+
+        .btn-ikuti{
+            background:#444;
+            color:white;
+            border-radius:10px;
+            padding:8px 25px;
+        }
+
+        .btn-ikuti:hover{
+            background:#222;
+        }
+
+        .footer{
+            background:linear-gradient(135deg,#4c66ff,#5f7cff);
+            color:white;
+            padding:50px 0 20px;
+        }
+
+        .footer h5{
+            font-weight:600;
+            margin-bottom:15px;
+        }
+
+        .footer a{
+            color:white;
+            text-decoration:none;
+            display:block;
+            margin-bottom:5px;
+        }
+
+        .footer a:hover{
+            text-decoration:underline;
+        }
+
+        .footer-bottom{
+            border-top:1px solid rgba(255,255,255,0.4);
+            margin-top:30px;
+            padding-top:15px;
+            text-align:center;
+            font-size:14px;
+        }
+    </style>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm custom-navbar">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center fw-bold" href="">
+                <span style="font-size:26px;"></span>
+                <span class="ms-2 fs-4">
+                    WEBINAR<span style="color:#0062f4">PRO</span>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="">profil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="">Kelas Online</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="">Artikel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="">Pendaftaran</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center">
+                    <a href="" class="me-3 text-dark text-decoration-none">
+                        Masuk
+                    </a>
+                    <a href="" class="btn btn-primary px-3 rounded-pill">Daftar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <img src="pexels-photo-1595391.jpeg" alt="bacground" class="img-fluid w-100" style="height: 400px; object-fit: cover;"> <br><br><br>
+    <h1 class="text-center mt-4">Selamat Datang di WEBINAR<span style="color:#0062f4">PRO</span></h1>
+    <h2 class="text-center">kapan kamu lagi mengikuti Webinar dengan GRATIS?</h2>
+    <h5 class="text-center">Jelajahi berbagai webinar menarik dan gratis hanya di WEBINARPRO!</h5> <br> <br>
+
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <img src="webinar.jpg"
+                width="auto"
+                class="webinar-img">
+        </div>
+
+        <div class="col-md-6">
+            <h3><b>Hadiri Webinar dari Komunitas dan Institusi Terkenal</b></h3>
+            <p>
+                Setiap minggunya platform webinar menghadirkan komunitas dan
+                institusi terbaik untuk memberikan pengalaman belajar menarik.
+            </p>
+        </div>
+    </div>
+
+    <div class="row align-items-center mt-5">
+        <div class="col-md-6">
+            <h3><b>Dapatkan Sertifikat dari Webinar</b></h3>
+            <p>
+                Setiap webinar menyediakan sertifikat digital resmi yang dapat
+                langsung diunduh melalui website.
+            </p>
+        </div>
+
+        <div class="col-md-6">
+            <div class="badge-box text-center">
+                <img src="centang.png"
+                    width="150">
+            </div>
+        </div>
+    </div>
+<br>
+<br>
+
+    <section class="cta-section">
+        <div class="container">
+        <h1 class="cta-title">
+            Tunggu Apa Lagi?<br>
+            Cari dan Daftar Webinar Sekarang
+        </h1>
+
+        <p class="cta-subtitle">
+            Bergabunglah dengan ribuan peserta lainnya dan dapatkan akses ke
+            ratusan webinar berkualitas tinggi
+        </p>
+
+        <a href="#" class="cta-btn">
+            <i class="bi bi-calendar3 me-2"></i>
+            Lihat Jadwal Webinar
+        </a>
+    </div>
+
+</div>
+</section>
+
+<section class="kelas-section">
+<div class="container">
+
+    <h4 class="mb-4">Kelas online</h4>
+
+    <div class="card card-kelas p-3">
+        <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b">
+        <p class="mt-2">Akan di Mulai</p>
+        <button class="btn btn-ikuti">Ikuti</button>
+    </div>
+</div>
+</section>
+
+<div class="container py-5">
+
+    <div class="form-header">
+        <small>FORMULIR PENDAFTARAN</small>
+        <h1>Daftar Sekarang</h1>
+        <p>Isi data di bawah untuk mengamankan tempat Anda.</p>
+    </div>
+
+    <div class="form-card">
+        <form>
+
+            <div class="mb-4">
+                <label class="form-label">Nama Lengkap</label>
+                <input type="text" class="form-control" placeholder="Masukkan nama lengkap">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="email@contoh.com">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Nomor WhatsApp</label>
+                <input type="text" class="form-control" placeholder="08xxxxxxxxxx">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Profesi</label>
+                <select class="form-select">
+                    <option selected>Pilih profesi Anda</option>
+                    <option>Pelajar</option>
+                    <option>Mahasiswa</option>
+                    <option>Karyawan</option>
+                    <option>Freelancer</option>
+                </select>
+            </div>
+
+            <button class="btn-daftar">
+                Daftar Sekarang — Gratis!
+            </button>
+        </form>
+
+        <p class="note">
+            Dengan mendaftar, Anda menyetujui menerima informasi webinar melalui email & WhatsApp.
+        </p>
+
+    </div>
+</div>
+
+
+<footer class="footer">
+<div class="container">
+<div class="row">
+
+    <div class="col-md-4">
+        <h5>webinar pro</h5>
+        <p>Platform webinar dan kelas online terdepan di Indonesia.</p>
+    </div>
+
+    <div class="col-md-4">
+        <h5>Menu</h5>
+        <a href="#">Beranda</a>
+        <a href="#">Profil</a>
+        <a href="#">Kelas Online</a>
+        <a href="#">Artikel</a>
+        <a href="#">Pendaftaran</a>
+    </div>
+
+    <div class="col-md-4">
+        <h5>Kontak</h5>
+        <p>
+            webinarpro.com<br>
+            +62 8823 2505 649<br>
+            Yogyakarta, Indonesia
+        </p>
+    </div>
+</div>
+
+<div class="footer-bottom">
+    Abdillah Raissa Al Mustafa XII RPL © 2026 | Rekayasa Perangkat Lunak SMK Muhiyo
+</div>
+
+</div>
+</footer>
+
+</body>
+</html>
